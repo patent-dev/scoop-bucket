@@ -1,19 +1,19 @@
 {
-    "version": "1.17.6",
+    "version": "1.17.7",
     "architecture": {
         "64bit": {
-            "url": "https://get.patent.dev/patent_1.17.6_windows_amd64.zip",
+            "url": "https://get.patent.dev/patent_1.17.7_windows_amd64.zip",
             "bin": [
                 "patent.exe"
             ],
-            "hash": "23654afd51a3656fda9cc9a3f66f69a82e79917896e4ccae1c0022c712692cf8"
+            "hash": "3c9e1d5660b30de616fb4832ff408c5717e1fd46c43bdf396cabb1d7efdd5171"
         },
         "arm64": {
-            "url": "https://get.patent.dev/patent_1.17.6_windows_arm64.zip",
+            "url": "https://get.patent.dev/patent_1.17.7_windows_arm64.zip",
             "bin": [
                 "patent.exe"
             ],
-            "hash": "2c6ec482d02838ab91aae2fcfbf2bbc445bf42e6ee83649b4b0d8715f9552c4c"
+            "hash": "999729df9bf04c9820bf5095116636a9fe3041ab4756a4c81cbdbe17ee738125"
         }
     },
     "homepage": "https://patent.dev",
